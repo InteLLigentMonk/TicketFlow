@@ -1,8 +1,8 @@
 # TicketFlow
 ## Summary
-An app developed by me to strengthen my skills in .NET.
-A ticket booking app.
+TicketFlow is an event ticketing platform where organizers publish events and visitors book and pay for tickets. Built with .NET 11 and C# 15.
 
 ## Commands
-dotnet build : Build the app
-dotnet test : Run all tests
+```powershell
+dotnet build: Build the app
+dotnet test: Run all tests
