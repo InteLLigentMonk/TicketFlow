@@ -1,9 +1,9 @@
 ﻿namespace TicketFlow.Domain.Tests;
 
-public class UnitTest1
+public class SmokeTests
 {
     [Fact]
-    public void Test1()
+    public void TestProject_IsWiredUp()
     {
     }
 }
