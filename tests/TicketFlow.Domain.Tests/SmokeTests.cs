@@ -3,7 +3,7 @@
 public class SmokeTests
 {
     [Fact]
-    public void Test1()
+    public void TestProject_IsWiredUp()
     {
     }
 }
