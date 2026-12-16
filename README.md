@@ -4,5 +4,6 @@ TicketFlow is an event ticketing platform where organizers publish events and vi
 
 ## Commands
 ```powershell
-dotnet build: Build the app
-dotnet test: Run all tests
+dotnet build   # build the solution
+dotnet test    # run all tests
+```
